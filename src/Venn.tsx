@@ -29,7 +29,8 @@ export function Venn({ results, selected, onSelect }: Props) {
     fans: [Math.max(a.cx + a.r, b.cx - b.r), b.cx + b.r],
   }
 
-  const fill = (r: Region) => (empty ? 'none' : `var(--${r}${selected === r ? '' : '-pale'})`)
+  // Regions always use the full logo colours; selection is an ink outline, so it never relies on hue.
+  const fill = (r: Region) => (empty ? 'none' : `var(--${r})`)
   const pick = (r: Region) => (empty ? undefined : () => onSelect(r))
 
   return (
@@ -38,12 +39,44 @@ export function Venn({ results, selected, onSelect }: Props) {
         <clipPath id="clip-a">
           <circle r="1" className="venn-c" style={place(a)} />
         </clipPath>
+        <clipPath id="clip-b">
+          <circle r="1" className="venn-c" style={place(b)} />
+        </clipPath>
+        {/* "outside a" / "outside b", for outlining the crescents */}
+        {[['out-a', a] as const, ['out-b', b] as const].map(([id, c]) => (
+          <mask key={id} id={id} maskUnits="userSpaceOnUse" x={-W} y={-H} width={3 * W} height={3 * H}>
+            <rect x={-W} y={-H} width={3 * W} height={3 * H} fill="#fff" />
+            <circle r="1" className="venn-c" style={{ ...place(c), fill: '#000', stroke: 'none' }} />
+          </mask>
+        ))}
       </defs>
       <circle r="1" className="venn-c venn-a" style={{ ...place(a), fill: fill('notFollowingBack') }} onClick={pick('notFollowingBack')} />
       <circle r="1" className="venn-c venn-b" style={{ ...place(b), fill: fill('fans') }} onClick={pick('fans')} />
       {!empty && (
         <g clipPath="url(#clip-a)">
           <circle r="1" className="venn-c venn-lens" style={{ ...place(b), fill: fill('mutuals') }} onClick={pick('mutuals')} />
+        </g>
+      )}
+      {!empty && (
+        <g className="venn-sel">
+          {selected === 'notFollowingBack' && (
+            <>
+              <g mask="url(#out-b)"><circle r="1" className="venn-c" style={place(a)} /></g>
+              <g clipPath="url(#clip-a)"><circle r="1" className="venn-c" style={place(b)} /></g>
+            </>
+          )}
+          {selected === 'mutuals' && (
+            <>
+              <g clipPath="url(#clip-b)"><circle r="1" className="venn-c" style={place(a)} /></g>
+              <g clipPath="url(#clip-a)"><circle r="1" className="venn-c" style={place(b)} /></g>
+            </>
+          )}
+          {selected === 'fans' && (
+            <>
+              <g mask="url(#out-a)"><circle r="1" className="venn-c" style={place(b)} /></g>
+              <g clipPath="url(#clip-b)"><circle r="1" className="venn-c" style={place(a)} /></g>
+            </>
+          )}
         </g>
       )}
       {empty ? (

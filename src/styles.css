@@ -8,9 +8,9 @@
   /* One colour per region of the diagram: you-follow-only, follow-you-only, both. */
   --notFollowingBack: #ff6b4a;
   --notFollowingBack-pale: #ffe1d9;
-  --fans: #3f7cff;
+  --fans: #2563eb;
   --fans-pale: #dce7ff;
-  --mutuals: #8a5cff;
+  --mutuals: #34208f;
   --mutuals-pale: #e9e1ff;
 
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -71,7 +71,8 @@ b { font-weight: 650; }
   vector-effect: non-scaling-stroke;
   cursor: pointer;
 }
-.venn:not(.is-empty) .venn-c { stroke: var(--ground); stroke-width: 2px; }
+.venn:not(.is-empty) .venn-c { stroke: var(--ground); stroke-width: 3px; }
+.venn .venn-sel .venn-c { fill: none; stroke: var(--ink); stroke-width: 5px; pointer-events: none; }
 .venn.is-empty .venn-c { fill: none; stroke: #9aa5b5; stroke-width: 1.5px; stroke-dasharray: 5 5; cursor: default; }
 .stage:has(.drop.is-over) .venn-a { stroke: var(--notFollowingBack); stroke-dasharray: none; stroke-width: 2.5px; }
 .stage:has(.drop.is-over) .venn-b { stroke: var(--fans); stroke-dasharray: none; stroke-width: 2.5px; }
@@ -81,7 +82,7 @@ b { font-weight: 650; }
   text-anchor: middle; dominant-baseline: middle; fill: var(--ink); pointer-events: none;
   animation: fade-in 0.6s 0.6s var(--ease) backwards;
 }
-.venn-n.is-on.venn-n-fans, .venn-n.is-on.venn-n-mutuals { fill: #fff; }
+.venn-n-fans, .venn-n-mutuals { fill: #fff; }
 @keyframes fade-in { from { opacity: 0; } }
 
 .note { font-size: 14px; color: var(--ink-2); padding: 8px 12px; background: var(--wash); border-radius: 2px; }
@@ -100,7 +101,7 @@ b { font-weight: 650; }
 .swatch { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--swatch); }
 .tab-n { font-weight: 700; font-size: 18px; }
 .tab[aria-selected='true'] { background: var(--ink); color: #fff; }
-.tab[aria-selected='true'] .swatch { background: var(--swatch); border-color: var(--swatch); }
+.tab[aria-selected='true'] .swatch { background: var(--swatch); border-color: #fff; }
 .tab-notFollowingBack, .panel-notFollowingBack { --swatch: var(--notFollowingBack); --swatch-pale: var(--notFollowingBack-pale); }
 .tab-fans, .panel-fans { --swatch: var(--fans); --swatch-pale: var(--fans-pale); }
 .tab-mutuals, .panel-mutuals { --swatch: var(--mutuals); --swatch-pale: var(--mutuals-pale); }
@@ -119,6 +120,7 @@ b { font-weight: 650; }
   .has-results .tab .swatch { display: none; }
   .has-results .tab-label { font-size: 13px; line-height: 1.2; order: 2; }
   .has-results .tab-n { order: 1; box-shadow: inset 0 -3px var(--swatch); padding: 0 2px; }
+  .has-results .tab[aria-selected='true'] .tab-n { box-shadow: inset 0 -3px #fff; }
 }
 
 /* ---------- drop zone ---------- */

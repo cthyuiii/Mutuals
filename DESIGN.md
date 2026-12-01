@@ -4,9 +4,9 @@ description: Your Instagram follow lists drawn to scale as one set diagram, read
 colors:
   notFollowingBack: "#ff6b4a"
   notFollowingBack-pale: "#ffe1d9"
-  fans: "#3f7cff"
+  fans: "#2563eb"
   fans-pale: "#dce7ff"
-  mutuals: "#8a5cff"
+  mutuals: "#34208f"
   mutuals-pale: "#e9e1ff"
   ink: "#0f1b2d"
   ink-2: "#4a5568"
@@ -133,10 +133,10 @@ Density is calm and list-like. Structure comes from 1px hairline rules and 2px n
 A neutral ink-on-white page with exactly three saturated hues, each owned by one region of the diagram.
 
 ### Primary (the three regions)
-- **Coral** (notFollowingBack): "You follow, they don't follow back". Left-only region, its tab swatch, its list-header rule. Selected-region numerals on coral stay ink.
-- **Signal Blue** (fans): "They follow you, you don't follow back". Right-only region and its swatch/rule. White numerals when selected.
-- **Lens Violet** (mutuals): the overlap. Also the drag-over state of the drop zone and the text caret, because "dropping the export in" is the act that produces mutuals. White numerals when selected.
-- **Pale tints** (notFollowingBack-pale, fans-pale, mutuals-pale): the unselected fill of each region and the hover/focus tint of rows in that region's list. Coral-pale also backs error messages; violet-pale is the text selection colour.
+- **Coral** (notFollowingBack): "You follow, they don't follow back". Left-only region, its tab swatch, its list-header rule. Numerals on coral are Ink.
+- **Signal Blue** (fans): "They follow you, you don't follow back". Right-only region and its swatch/rule. Numerals on it are white.
+- **Lens Violet** (mutuals): the overlap. Also the drag-over state of the drop zone and the text caret, because "dropping the export in" is the act that produces mutuals. Numerals on it are white.
+- **Pale tints** (notFollowingBack-pale, fans-pale, mutuals-pale): the hover/focus tint of rows in that region's list. Coral-pale also backs error messages; violet-pale is the text selection colour.
 
 ### Neutral
 - **Night Ink** (ink): text, primary buttons, the selected tab, focus outlines, numbered step discs. Primary-button hover deepens to #24344d.
@@ -152,6 +152,8 @@ A neutral ink-on-white page with exactly three saturated hues, each owned by one
 **The Three Sets Rule.** Coral, blue and violet each mean one set and appear only where that set is meant: its region, swatch, header rule, row tint. No fourth hue, and no region colour used for generic emphasis.
 
 **The Never-Alone Rule.** A region colour is always accompanied by its label and count. Colour confirms; text informs.
+
+**The Three Lightnesses Rule.** The region colours differ in lightness, not just hue: Coral is light, Signal Blue is mid, Lens Violet is dark (relative luminance about 0.32 / 0.15 / 0.04). That keeps the three regions distinct under red-green and blue-yellow colour blindness and in greyscale. A palette change must keep this order and spacing; check it with Chrome's vision-deficiency emulation.
 
 ## Typography
 
@@ -204,8 +206,8 @@ Plain, ink-bordered, confident.
 
 ### Region Tabs (segmented control)
 - **Desktop:** a stacked group inside one 1px Hairline border; each row 52px min, swatch + label + bold tabular count; rows split by Hairlines; hover Wash.
-- **Selected:** Ink fill, white text, swatch filled with its region colour.
-- **Mobile with results:** a sticky three-column bar; swatch hidden, count on top with a 3px region-coloured underline, 13px label below, columns split by vertical Hairlines.
+- **Selected:** Ink fill, white text, swatch filled with its region colour inside a white ring (so dark violet stays visible on Ink).
+- **Mobile with results:** a sticky three-column bar; swatch hidden, count on top with a 3px region-coloured underline (white on the selected tab), 13px label below, columns split by vertical Hairlines.
 
 ### Inputs / Fields
 - **Filter:** 44px tall, 1px Field Stroke border, 2px corners, white fill, 44px right padding to hold a clear button (12px stroked X in a 44px hit area). Native search-cancel is suppressed.
@@ -221,8 +223,9 @@ Plain, ink-bordered, confident.
 - **Panel header:** heading + count, filter and actions, closed by a 3px rule in the current region colour.
 
 ### Set Diagram (signature)
-- Two circles of area proportional to "following" and "followers", the overlap clipped as a lens; 2px Ground strokes separate regions.
-- Unselected regions fill pale, the selected region fills full strength. Counts sit centred in a region only when they fit.
+- Two circles of area proportional to "following" and "followers", the overlap clipped as a lens.
+- All three regions always fill at full strength, matching the wordmark. The selected region is outlined with a 5px Ink stroke (drawn around exactly that region via clip and mask), so selection never depends on hue. Counts sit centred in a region only when they fit.
+- Regions are separated by 3px Ground strokes.
 - **Empty:** dashed Outline Grey circles with "You follow" / "Follow you" hints.
 - **Motion:** circles transform into place over 1.1s on cubic-bezier(0.16, 1, 0.3, 1); counts fade in after 0.6s. Fills change in 0.25s. All motion is removed under reduced-motion.
 

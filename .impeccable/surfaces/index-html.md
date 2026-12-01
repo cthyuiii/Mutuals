@@ -13,7 +13,7 @@ The single page of Mutuals (index.html + src/). Mode: Operate (the tool), with a
 
 THESIS: The data is a set comparison, so the page draws it to scale: an area-proportional Euler diagram of "You follow" and "Follow you" whose three regions are the three lists. Refuses the category default of a stat row plus avatar list in a rounded white card.
 
-OWN-WORLD: White ground, ink #0f1b2d. Flat ink circles: coral #ff6b4a (you follow only: not following back), blue #3f7cff (follow you only: fans), violet #8a5cff lens (mutuals). Schibsted Grotesk, heavy weights for counts, tabular figures. Hairline rules, square-ish 2px corners, no shadows, no cards. Region colour repeats as the swatch on tabs and the rule on list headers.
+OWN-WORLD: White ground, ink #0f1b2d. Flat ink circles: coral #ff6b4a (you follow only: not following back), blue #2563eb (follow you only: fans), dark violet #34208f lens (mutuals). Schibsted Grotesk, heavy weights for counts, tabular figures. Hairline rules, square-ish 2px corners, no shadows, no cards. Region colour repeats as the swatch on tabs and the rule on list headers.
 
 STORY: The visitor learns they need their own export (Instagram has no API for this and wants no password given away), follows the guide, drops the ZIP, sees the diagram resolve to their real proportions, taps a region, scans or searches the list, opens profiles, downloads CSV.
 

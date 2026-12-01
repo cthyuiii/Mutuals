@@ -37,16 +37,16 @@
       "fans": {
         "role": "primary",
         "displayName": "Signal Blue",
-        "canonical": "#3f7cff",
+        "canonical": "#2563eb",
         "tonalRamp": [
-          "#13254d",
-          "#203e80",
-          "#2c57b2",
-          "#376de0",
-          "#6596ff",
-          "#95b7ff",
-          "#c5d8ff",
-          "#ecf2ff"
+          "#0b1e46",
+          "#123276",
+          "#1a45a4",
+          "#2157cf",
+          "#5182ef",
+          "#7ca1f3",
+          "#b3c8f8",
+          "#e9effd"
         ]
       },
       "fans-pale": {
@@ -67,16 +67,16 @@
       "mutuals": {
         "role": "primary",
         "displayName": "Lens Violet",
-        "canonical": "#8a5cff",
+        "canonical": "#34208f",
         "tonalRamp": [
-          "#291c4d",
-          "#452e80",
-          "#6140b2",
-          "#7951e0",
-          "#a17dff",
-          "#bfa5ff",
-          "#dcceff",
-          "#f3efff"
+          "#100a2b",
+          "#1a1048",
+          "#241664",
+          "#2e1c7e",
+          "#5d4da5",
+          "#8579bc",
+          "#b8b1d8",
+          "#ebe9f4"
         ]
       },
       "mutuals-pale": {
@@ -302,7 +302,7 @@
       "kind": "nav",
       "refersTo": "tab",
       "description": "Segmented list selector; swatch + label + tabular count, selected inverts to Ink.",
-      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\" style=\"--sw:#ff6b4a\"><span class=\"ds-sw\"></span><span>Don't follow you back</span><span class=\"ds-n\">31</span></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" style=\"--sw:#3f7cff\"><span class=\"ds-sw\"></span><span>You don't follow back</span><span class=\"ds-n\">47</span></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" style=\"--sw:#8a5cff\"><span class=\"ds-sw\"></span><span>Mutuals</span><span class=\"ds-n\">89</span></button></div>",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\" style=\"--sw:#ff6b4a\"><span class=\"ds-sw\"></span><span>Don't follow you back</span><span class=\"ds-n\">31</span></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" style=\"--sw:#2563eb\"><span class=\"ds-sw\"></span><span>You don't follow back</span><span class=\"ds-n\">47</span></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" style=\"--sw:#34208f\"><span class=\"ds-sw\"></span><span>Mutuals</span><span class=\"ds-n\">89</span></button></div>",
       "css": ".ds-tabs { display:grid; border:1px solid var(--rule,#dfe3ea); border-radius:2px; background:#fff; max-width:420px; } .ds-tab { display:grid; grid-template-columns:14px 1fr auto; align-items:center; gap:12px; min-height:52px; padding:10px 16px; text-align:left; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; color:var(--ink,#0f1b2d); background:none; border:0; cursor:pointer; } .ds-tab + .ds-tab { border-top:1px solid var(--rule,#dfe3ea); } .ds-tab:hover { background:var(--wash,#f4f6f9); } .ds-tab:focus-visible { outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; } .ds-sw { width:14px; height:14px; border-radius:50%; border:2px solid var(--sw); } .ds-n { font-weight:700; font-size:18px; font-variant-numeric:tabular-nums; } .ds-tab[aria-selected='true'] { background:var(--ink,#0f1b2d); color:#fff; } .ds-tab[aria-selected='true'] .ds-sw { background:var(--sw); }"
     },
     {
@@ -319,7 +319,7 @@
       "refersTo": "drop-zone",
       "description": "Dashed waiting area; turns solid violet on drag-over.",
       "html": "<div class=\"ds-drop\"><p class=\"ds-drop-t\">Add your Instagram export</p><p class=\"ds-drop-s\">The .zip file, exactly as you downloaded it.</p></div>",
-      "css": ".ds-drop { display:grid; gap:14px; padding:24px; border:1.5px dashed #9aa5b5; border-radius:2px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; color:var(--ink,#0f1b2d); transition:background .2s ease, border-color .2s ease; } .ds-drop:hover { background:var(--mutuals-pale,#e9e1ff); border-color:var(--mutuals,#8a5cff); border-style:solid; } .ds-drop-t { margin:0; font-size:20px; font-weight:700; letter-spacing:-0.01em; } .ds-drop-s { margin:-10px 0 0; color:var(--ink-2,#4a5568); }"
+      "css": ".ds-drop { display:grid; gap:14px; padding:24px; border:1.5px dashed #9aa5b5; border-radius:2px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; color:var(--ink,#0f1b2d); transition:background .2s ease, border-color .2s ease; } .ds-drop:hover { background:var(--mutuals-pale,#e9e1ff); border-color:var(--mutuals,#34208f); border-style:solid; } .ds-drop-t { margin:0; font-size:20px; font-weight:700; letter-spacing:-0.01em; } .ds-drop-s { margin:-10px 0 0; color:var(--ink-2,#4a5568); }"
     },
     {
       "name": "User Row",
@@ -333,7 +333,7 @@
       "name": "Set Diagram",
       "kind": "custom",
       "refersTo": "",
-      "description": "Signature: area-proportional circles, lens clipped, selected region at full strength.",
+      "description": "Signature: area-proportional circles, lens clipped, all regions at full strength, the selected one outlined in Ink.",
       "html": "<svg class=\"ds-venn\" viewBox=\"0 0 400 280\"><defs><clipPath id=\"ds-ca\"><circle cx=\"160\" cy=\"140\" r=\"110\"/></clipPath></defs><circle cx=\"160\" cy=\"140\" r=\"110\" fill=\"#ff6b4a\"/><circle cx=\"250\" cy=\"140\" r=\"118\" fill=\"#dce7ff\"/><circle clip-path=\"url(#ds-ca)\" cx=\"250\" cy=\"140\" r=\"118\" fill=\"#e9e1ff\"/><text x=\"85\" y=\"140\">31</text><text x=\"200\" y=\"140\">89</text><text x=\"320\" y=\"140\">47</text></svg>",
       "css": ".ds-venn { width:360px; height:auto; } .ds-venn circle { stroke:#fff; stroke-width:2px; vector-effect:non-scaling-stroke; } .ds-venn text { font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:26px; font-weight:800; letter-spacing:-0.02em; font-variant-numeric:tabular-nums; text-anchor:middle; dominant-baseline:middle; fill:#0f1b2d; }"
     }
