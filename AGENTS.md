@@ -5,7 +5,13 @@ short and current; update it in the same PR that changes a command or convention
 
 ## Project
 
-<!-- What this repo is, who uses it, and the main entry points. -->
+Mutuals: a static Vite + React + TypeScript page that compares Instagram
+followers/following from the user's own data export, entirely in the browser.
+Entry: `index.html` → `src/main.tsx` → `src/App.tsx`. Pure logic lives in
+`src/lib/` (zip reader, export parser, diagram geometry) with tests in
+`src/lib/lib.test.ts`. Product context: `PRODUCT.md`; design direction:
+`.impeccable/surfaces/index-html.md`. Never add network calls that send export
+data anywhere.
 
 ## Environment
 
@@ -16,8 +22,8 @@ short and current; update it in the same PR that changes a command or convention
 ## Commands
 
 - Lint everything: `pre-commit run --all-files`
-- Tests: see the `test` job in `.github/workflows/ci.yml`; run the step for the
-  language you touched (e.g. `uv run pytest`, `npm test`, `go test ./...`, `cargo test`).
+- Dev server: `npm run dev`; build: `npm run build`
+- Tests: `npm test` (Vitest); lint: `npm run lint` (oxlint)
 
 ## Conventions
 

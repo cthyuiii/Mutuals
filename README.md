@@ -1,75 +1,57 @@
-# personal_dev_template
+# Mutuals
 
-Template for new GitHub repos: a universal dev container plus CI, linting,
-releases, security and AI-agent context.
+See who doesn't follow you back on Instagram, using your own data export.
+No login, no password, nothing uploaded.
 
-## Create a repo
+Mutuals reads the "Followers and following" files from Instagram's official
+data export and draws them as a to-scale diagram with three lists:
 
-```bash
-cd ~/Desktop/project
-./personal_dev_template/scripts/new-repo.sh my-app "What my-app does"
+- **Don't follow you back**: you follow them, they don't follow you
+- **You don't follow back**: they follow you, you don't follow them
+- **Mutuals**: you follow each other
+
+Everything runs in the browser. The export is never sent anywhere.
+
+## Why an export and not an API?
+
+Instagram has no public API that returns your followers. Its official API only
+serves business and creator tools, and apps that ask for your password log in
+as you, which breaks Instagram's rules and can get the account restricted. The
+data export is the only official way to get these lists. The page includes a
+step-by-step guide; in short:
+
+1. Instagram → profile → menu → **Accounts Center**
+2. **Your information and permissions → Export your information → Create export**
+3. Choose your profile → **Export to device**
+4. **Customize information**: tick only **Followers and following**
+5. Date range **All time**, format **JSON** → **Start export**
+6. When it's ready, download the `.zip` and drop it on the page (no need to unzip)
+
+Mutuals accepts the ZIP itself (including very large or ZIP64 archives, read in
+slices) or the loose `following.json` and `followers_*.json` files. HTML-format
+exports work too.
+
+## Development
+
+```sh
+npm install
+npm run dev       # local dev server
+npm test          # unit tests (Vitest)
+npm run lint      # oxlint
+npm run build     # static site in dist/
 ```
 
-This creates `cthyuiii/my-app` (public) from this template, clones it, removes
-the template-only files, writes a starter README from
-[`scripts/README.template.md`](scripts/README.template.md), and applies the settings GitHub doesn't copy from
-templates (see [Repo settings](#repo-settings)). The GitHub "Use this template"
-button also works but skips those settings.
+The build uses a relative base path, so `dist/` can be served from any
+subpath, e.g. GitHub Pages at `/Mutuals/`.
 
-## What new repos get
+## Layout
 
-| File | Purpose |
+| Path | What |
 | --- | --- |
-| `.devcontainer/devcontainer.json` | Uses the prebuilt `ghcr.io/cthyuiii/universal` image + shared Claude login |
-| `.github/workflows/ci.yml` | `lint` (pre-commit) and `test` (per language, runs only if its manifest exists) |
-| `.pre-commit-config.yaml`, `ruff.toml` | ruff check + format, shellcheck, actionlint, gitleaks, whitespace/YAML/TOML checks |
-| `.github/workflows/pr-title.yml` | Fails PRs whose title isn't a Conventional Commit |
-| `.github/workflows/release-please.yml`, `release-please-config.json`, `.release-please-manifest.json` | Release PRs, `CHANGELOG.md`, tags and GitHub releases (`simple` type, starting from 0.1.0) |
-| `.github/workflows/stale.yml` | Marks issues/PRs stale after 60 days, closes 14 days later; `pinned`/`security` exempt |
-| `.github/dependabot.yml` | Weekly updates for Actions, dev container and pre-commit hooks |
-| `.coderabbit.yaml` | AI PR reviews |
-| `.github/ISSUE_TEMPLATE/`, `pull_request_template.md` | Bug/feature forms, PR checklist |
-| `AGENTS.md`, `CLAUDE.md` | AI agent context; `CLAUDE.md` imports `AGENTS.md` |
+| `src/lib/zip.ts` | Minimal ZIP reader (central directory + needed entries only) |
+| `src/lib/parse.ts` | Export parsing, comparison, CSV |
+| `src/lib/venn.ts` | Area-proportional two-circle diagram geometry |
+| `src/App.tsx`, `src/Venn.tsx`, `src/Guide.tsx` | The page |
+| `PRODUCT.md` | Product context for design work |
 
-The `test` job covers `pyproject.toml` (uv + pytest), `package.json` (npm lint +
-test), `go.mod` (gofmt, vet, test), `Cargo.toml` (fmt, clippy, test), `pom.xml`
-/ `gradlew` (Java 21) and `CMakeLists.txt` (cmake + ctest).
-
-## Repo settings
-
-Applied by `new-repo.sh`:
-
-- Squash merge only, PR title as the commit message, delete branch on merge
-- Secret scanning + push protection
-- Dependabot alerts + security update PRs
-- CodeQL default setup (detects languages itself)
-- Actions token read-only by default; Actions may create PRs (for release-please)
-- Ruleset on `main`: PR required, `lint`/`test`/`pr-title` must pass, no force-push or deletion
-
-## One-time setup
-
-1. **Make the image public.** After the first `build-image` run finishes
-   (Actions tab), open
-   [the package settings](https://github.com/users/cthyuiii/packages/container/universal/settings),
-   scroll to **Danger Zone → Change visibility**, choose **Public** and type
-   `universal` to confirm. This can't be undone; the image holds no secrets.
-2. **CodeRabbit.** Install the [CodeRabbit GitHub App](https://github.com/apps/coderabbitai)
-   with **All repositories** access, so repos made by `new-repo.sh` are covered.
-   Check it at [github.com/settings/installations](https://github.com/settings/installations).
-   It's working when a new PR gets a CodeRabbit summary comment within a few minutes.
-3. **Claude Code login.** Nothing to install. The first time you run `claude` in
-   any dev container, log in; it's saved in the `claude-credentials` Docker
-   volume, which every dev container on the machine shares. This is separate
-   from your Mac's own Claude login (macOS keeps that in the Keychain). To log
-   out everywhere: `docker volume rm claude-credentials` (stop the containers first).
-
-## Notes
-
-- **release-please PRs don't trigger CI** (PRs opened with `GITHUB_TOKEN` never
-  do), so merge them with the ruleset bypass checkbox.
-- **New language?** Copy the commented block in `dependabot.yml` for its package
-  manager. CodeQL picks up interpreted languages automatically; for Java or
-  C/C++, add them under Settings → Code security → CodeQL → Edit.
-- **Template-only files** (`.devcontainer/image/`, `build-image.yml`, `scripts/`)
-  are removed from new repos. The image is built natively for amd64 and arm64
-  (Apple Silicon), weekly and on changes to `.devcontainer/image/`.
+Mutuals isn't affiliated with Instagram or Meta.

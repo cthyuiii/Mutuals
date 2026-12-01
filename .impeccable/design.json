@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "title": "Design System: Mutuals",
+  "extensions": {
+    "colorMeta": {
+      "notFollowingBack": {
+        "role": "primary",
+        "displayName": "Coral",
+        "canonical": "#ff6b4a",
+        "tonalRamp": [
+          "#4d2016",
+          "#803625",
+          "#b24b34",
+          "#e05e41",
+          "#ff896e",
+          "#ffae9b",
+          "#ffd3c9",
+          "#fff0ed"
+        ]
+      },
+      "notFollowingBack-pale": {
+        "role": "primary",
+        "displayName": "Coral Pale",
+        "canonical": "#ffe1d9",
+        "tonalRamp": [
+          "#4d4441",
+          "#80706c",
+          "#b29e98",
+          "#e0c6bf",
+          "#ffe7e1",
+          "#ffeeea",
+          "#fff6f4",
+          "#fffcfb"
+        ]
+      },
+      "fans": {
+        "role": "primary",
+        "displayName": "Signal Blue",
+        "canonical": "#3f7cff",
+        "tonalRamp": [
+          "#13254d",
+          "#203e80",
+          "#2c57b2",
+          "#376de0",
+          "#6596ff",
+          "#95b7ff",
+          "#c5d8ff",
+          "#ecf2ff"
+        ]
+      },
+      "fans-pale": {
+        "role": "primary",
+        "displayName": "Signal Blue Pale",
+        "canonical": "#dce7ff",
+        "tonalRamp": [
+          "#42454d",
+          "#6e7480",
+          "#9aa2b2",
+          "#c2cbe0",
+          "#e3ecff",
+          "#ecf2ff",
+          "#f4f8ff",
+          "#fcfdff"
+        ]
+      },
+      "mutuals": {
+        "role": "primary",
+        "displayName": "Lens Violet",
+        "canonical": "#8a5cff",
+        "tonalRamp": [
+          "#291c4d",
+          "#452e80",
+          "#6140b2",
+          "#7951e0",
+          "#a17dff",
+          "#bfa5ff",
+          "#dcceff",
+          "#f3efff"
+        ]
+      },
+      "mutuals-pale": {
+        "role": "primary",
+        "displayName": "Lens Violet Pale",
+        "canonical": "#e9e1ff",
+        "tonalRamp": [
+          "#46444d",
+          "#747080",
+          "#a39eb2",
+          "#cdc6e0",
+          "#ede7ff",
+          "#f3eeff",
+          "#f8f6ff",
+          "#fdfcff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#0f1b2d",
+        "tonalRamp": [
+          "#05080e",
+          "#080e16",
+          "#0a131f",
+          "#0f1b2d",
+          "#24344d",
+          "#7b828c",
+          "#b7bbc0",
+          "#e7e8ea"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#4a5568",
+        "tonalRamp": [
+          "#161a1f",
+          "#252a34",
+          "#343b49",
+          "#4a5568",
+          "#6e7786",
+          "#9ba2ac",
+          "#c9ccd2",
+          "#edeef0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#dfe3ea",
+        "tonalRamp": [
+          "#434446",
+          "#707275",
+          "#9c9fa4",
+          "#c4c8ce",
+          "#dfe3ea",
+          "#edf0f3",
+          "#f5f7f9",
+          "#fcfcfd"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#4d4d4d",
+          "#808080",
+          "#b2b2b2",
+          "#e0e0e0",
+          "#f4f6f9",
+          "#fafafa",
+          "#fdfdfd",
+          "#ffffff"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#f4f6f9",
+        "tonalRamp": [
+          "#494a4b",
+          "#7a7b7c",
+          "#abacae",
+          "#d7d8db",
+          "#f4f6f9",
+          "#f9fafc",
+          "#fcfcfd",
+          "#fefefe"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Outline Grey",
+        "canonical": "#9aa5b5",
+        "tonalRamp": [
+          "#2e3236",
+          "#4d525a",
+          "#6c737f",
+          "#88919f",
+          "#9aa5b5",
+          "#c7ced6",
+          "#e1e4e9",
+          "#f5f6f8"
+        ]
+      },
+      "field-stroke": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "canonical": "#b9c1cd",
+        "tonalRamp": [
+          "#383a3e",
+          "#5c6066",
+          "#828790",
+          "#a3aab4",
+          "#b9c1cd",
+          "#d8dde4",
+          "#eaecf0",
+          "#f8f9fa"
+        ]
+      },
+      "error-ink": {
+        "role": "neutral",
+        "displayName": "Error Ink",
+        "canonical": "#a3200a",
+        "tonalRamp": [
+          "#310a03",
+          "#521005",
+          "#721607",
+          "#a3200a",
+          "#b54d3b",
+          "#cc8478",
+          "#e3bcb6",
+          "#f6e9e6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Results sentence above the diagram; leading number at 800."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Guide and FAQ headings; list panel heading at 24px/700."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Drop-zone title; 18px for step titles and tab counts."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Counts inside diagram regions, tabular."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose and list rows; guide capped at 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Notes, legends, privacy line, footer in Slate."
+      }
+    },
+    "shadows": [
+      {
+        "name": "region-underline",
+        "value": "inset 0 -3px var(--swatch)",
+        "purpose": "Mobile tab count underline in region colour; a flat rule, not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Diagram circles settle (1.1s), count fade-in (0.6s after 0.6s), FAQ chevron (0.25s)."
+      },
+      {
+        "name": "state-fade",
+        "value": "0.15s ease",
+        "purpose": "Button, row and icon hover transitions; drop zone uses 0.2s, region fills 0.25s."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0s",
+        "purpose": "All transitions and animations removed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink-filled action; the file chooser.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Choose your export</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; font-weight:600; color:var(--ink,#0f1b2d); background:var(--ground,#fff); border:1px solid var(--ink,#0f1b2d); border-radius:2px; cursor:pointer; transition:background .15s ease, color .15s ease; } .ds-btn-primary { background:var(--ink,#0f1b2d); color:#fff; } .ds-btn-primary:hover { background:#24344d; } .ds-btn:focus-visible { outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ink-bordered on white; sample data, CSV download.",
+      "html": "<button class=\"ds-btn2\">Download CSV</button>",
+      "css": ".ds-btn2 { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; font-weight:600; color:var(--ink,#0f1b2d); background:var(--ground,#fff); border:1px solid var(--ink,#0f1b2d); border-radius:2px; cursor:pointer; transition:background .15s ease; } .ds-btn2:hover { background:var(--wash,#f4f6f9); } .ds-btn2:focus-visible { outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Borderless Slate text action; Start over.",
+      "html": "<button class=\"ds-btn-quiet\">Start over</button>",
+      "css": ".ds-btn-quiet { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; font-weight:600; color:var(--ink-2,#4a5568); background:transparent; border:1px solid transparent; border-radius:2px; cursor:pointer; transition:background .15s ease; } .ds-btn-quiet:hover { background:var(--wash,#f4f6f9); } .ds-btn-quiet:focus-visible { outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; }"
+    },
+    {
+      "name": "Region Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Segmented list selector; swatch + label + tabular count, selected inverts to Ink.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\" style=\"--sw:#ff6b4a\"><span class=\"ds-sw\"></span><span>Don't follow you back</span><span class=\"ds-n\">31</span></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" style=\"--sw:#3f7cff\"><span class=\"ds-sw\"></span><span>You don't follow back</span><span class=\"ds-n\">47</span></button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" style=\"--sw:#8a5cff\"><span class=\"ds-sw\"></span><span>Mutuals</span><span class=\"ds-n\">89</span></button></div>",
+      "css": ".ds-tabs { display:grid; border:1px solid var(--rule,#dfe3ea); border-radius:2px; background:#fff; max-width:420px; } .ds-tab { display:grid; grid-template-columns:14px 1fr auto; align-items:center; gap:12px; min-height:52px; padding:10px 16px; text-align:left; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; color:var(--ink,#0f1b2d); background:none; border:0; cursor:pointer; } .ds-tab + .ds-tab { border-top:1px solid var(--rule,#dfe3ea); } .ds-tab:hover { background:var(--wash,#f4f6f9); } .ds-tab:focus-visible { outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; } .ds-sw { width:14px; height:14px; border-radius:50%; border:2px solid var(--sw); } .ds-n { font-weight:700; font-size:18px; font-variant-numeric:tabular-nums; } .ds-tab[aria-selected='true'] { background:var(--ink,#0f1b2d); color:#fff; } .ds-tab[aria-selected='true'] .ds-sw { background:var(--sw); }"
+    },
+    {
+      "name": "Filter Input",
+      "kind": "input",
+      "refersTo": "input-filter",
+      "description": "44px search field with Field Stroke border.",
+      "html": "<input class=\"ds-input\" type=\"search\" placeholder=\"Filter usernames\">",
+      "css": ".ds-input { min-height:44px; width:280px; padding:0 44px 0 14px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; color:var(--ink,#0f1b2d); border:1px solid #b9c1cd; border-radius:2px; background:#fff; } .ds-input::placeholder { color:#66707f; } .ds-input:focus-visible { border-color:var(--ink,#0f1b2d); outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; }"
+    },
+    {
+      "name": "Drop Zone",
+      "kind": "custom",
+      "refersTo": "drop-zone",
+      "description": "Dashed waiting area; turns solid violet on drag-over.",
+      "html": "<div class=\"ds-drop\"><p class=\"ds-drop-t\">Add your Instagram export</p><p class=\"ds-drop-s\">The .zip file, exactly as you downloaded it.</p></div>",
+      "css": ".ds-drop { display:grid; gap:14px; padding:24px; border:1.5px dashed #9aa5b5; border-radius:2px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; color:var(--ink,#0f1b2d); transition:background .2s ease, border-color .2s ease; } .ds-drop:hover { background:var(--mutuals-pale,#e9e1ff); border-color:var(--mutuals,#8a5cff); border-style:solid; } .ds-drop-t { margin:0; font-size:20px; font-weight:700; letter-spacing:-0.01em; } .ds-drop-s { margin:-10px 0 0; color:var(--ink-2,#4a5568); }"
+    },
+    {
+      "name": "User Row",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Hairline-ruled list row; hover tints with the current region's pale colour.",
+      "html": "<ul class=\"ds-users\" style=\"--swp:#ffe1d9\"><li><a href=\"#\">ada.bakes</a></li><li><a href=\"#\">felix_climbs</a></li></ul>",
+      "css": ".ds-users { list-style:none; margin:0; padding:0; max-width:280px; font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:16px; } .ds-users li { border-bottom:1px solid var(--rule,#dfe3ea); } .ds-users a { display:flex; align-items:center; min-height:44px; margin:0 -8px; padding:0 8px; border-radius:2px; color:var(--ink,#0f1b2d); text-decoration:none; transition:background .15s ease; } .ds-users a:hover, .ds-users a:focus-visible { background:var(--swp); } .ds-users a:focus-visible { outline:2px solid var(--ink,#0f1b2d); outline-offset:2px; }"
+    },
+    {
+      "name": "Set Diagram",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Signature: area-proportional circles, lens clipped, selected region at full strength.",
+      "html": "<svg class=\"ds-venn\" viewBox=\"0 0 400 280\"><defs><clipPath id=\"ds-ca\"><circle cx=\"160\" cy=\"140\" r=\"110\"/></clipPath></defs><circle cx=\"160\" cy=\"140\" r=\"110\" fill=\"#ff6b4a\"/><circle cx=\"250\" cy=\"140\" r=\"118\" fill=\"#dce7ff\"/><circle clip-path=\"url(#ds-ca)\" cx=\"250\" cy=\"140\" r=\"118\" fill=\"#e9e1ff\"/><text x=\"85\" y=\"140\">31</text><text x=\"200\" y=\"140\">89</text><text x=\"320\" y=\"140\">47</text></svg>",
+      "css": ".ds-venn { width:360px; height:auto; } .ds-venn circle { stroke:#fff; stroke-width:2px; vector-effect:non-scaling-stroke; } .ds-venn text { font-family: 'Schibsted Grotesk Variable', system-ui, sans-serif; font-size:26px; font-weight:800; letter-spacing:-0.02em; font-variant-numeric:tabular-nums; text-anchor:middle; dominant-baseline:middle; fill:#0f1b2d; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Diagram Is the Interface",
+    "overview": "Mutuals is a white sheet with one figure on it: an area-proportional Euler diagram of \"You follow\" and \"Follow you\", drawn flat in three region colours. Everything else on the page is ink, hairlines and type, arranged to read that figure and to move through its three lists. The diagram is both the headline and the navigation: its regions are clickable, and the same three colours return as tab swatches, list-header rules and row hover tints, so colour always means \"which set\".\n\nDensity is calm and list-like. Structure comes from 1px hairline rules and 2px near-square corners, not from containers; there are no raised cards and no elevation. Weight carries emphasis: counts and the wordmark run at 800, prose at 400, so a page of numbers reads in one glance. Motion is a single gesture, the circles gliding once from their dashed empty outlines to their measured positions, plus quick state fades.",
+    "keyCharacteristics": [
+      "One figure, drawn to scale, three flat region colours; everything else is ink on white.",
+      "Region colour is a set identity, repeated as swatch, header rule and row tint, never decoration.",
+      "Hairline rules (1px) and 2px corners; flat, no elevation.",
+      "Heavy tabular numerals against regular-weight prose, one grotesk family.",
+      "Never information by colour alone: every region also carries a text label and a count."
+    ],
+    "rules": [
+      {
+        "name": "The Three Sets Rule",
+        "body": "Coral, blue and violet each mean one set and appear only where that set is meant: its region, swatch, header rule, row tint. No fourth hue, and no region colour used for generic emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never-Alone Rule",
+        "body": "A region colour is always accompanied by its label and count. Colour confirms; text informs.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Tabular figures apply only to numbers (summary bold, diagram counts, tab counts, list counts, step numerals), never to prose, because this face makes punctuation tabular too.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight-Not-Size Rule",
+        "body": "Emphasis is a weight jump (to 650-800), not a size jump. Strong inline text is 650.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Nothing floats. Use a 1px Hairline, a Wash fill, or an Ink inversion to separate; never a drop shadow or a raised card.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do draw quantities to scale; the diagram's areas must stay proportional to the real counts.",
+      "Do tie every use of coral, blue or violet to its set, and pair it with the set's label and count.",
+      "Do separate with 1px Hairline (rule) and fill quiet areas with Wash (wash).",
+      "Do keep rectangles at 2px corners and circles fully round.",
+      "Do keep interactive targets at 44px minimum and focus as a 2px Ink outline offset 2px.",
+      "Do use dashed Outline Grey for \"empty / waiting\" and solid strokes for \"has data\".",
+      "Do use tabular figures on numbers only."
+    ],
+    "donts": [
+      "Don't add drop shadows, raised cards or elevation; the sheet stays flat.",
+      "Don't introduce a fourth accent hue or use a region colour as generic emphasis.",
+      "Don't use mid-range rounded corners (pills, 8-16px boxes).",
+      "Don't imitate Instagram's or Meta's branding, logo or gradient (PRODUCT.md brand commitment).",
+      "Don't convey meaning by colour alone."
+    ]
+  }
+}
