@@ -3,6 +3,10 @@
 See who doesn't follow you back on Instagram, using your own data export.
 No login, no password, nothing uploaded.
 
+**[Open Mutuals →](https://cthyuiii.github.io/Mutuals/)**
+
+![Mutuals results: a to-scale diagram of who you follow and who follows you, with the list of accounts that don't follow you back](docs/screenshots/results.png)
+
 Mutuals reads the "Followers and following" files from Instagram's official
 data export and draws them as a to-scale diagram with three lists:
 
@@ -11,6 +15,13 @@ data export and draws them as a to-scale diagram with three lists:
 - **Mutuals**: you follow each other
 
 Everything runs in the browser. The export is never sent anywhere.
+
+<p>
+  <img src="docs/screenshots/home.png" width="68%" alt="Start screen: an empty diagram, the box to add your export, and the step-by-step guide to getting it from Instagram">
+  <img src="docs/screenshots/mobile.png" width="28%" alt="Results on a phone: the diagram, three tabs, and the list">
+</p>
+
+The screenshots use the built-in sample data; those accounts are made up.
 
 ## Why an export and not an API?
 
@@ -25,7 +36,7 @@ step-by-step guide; in short:
 3. Choose your profile → **Export to device**
 4. **Customize information**: tick only **Followers and following**
 5. Date range **All time**, format **JSON** → **Start export**
-6. When it's ready, download the `.zip` and drop it on the page (no need to unzip)
+6. When it's ready, download the `.zip` and add it on the page (no need to unzip)
 
 Mutuals accepts the ZIP itself (including very large or ZIP64 archives, read in
 slices) or the loose `following.json` and `followers_*.json` files. HTML-format
@@ -41,8 +52,8 @@ npm run lint      # oxlint
 npm run build     # static site in dist/
 ```
 
-The build uses a relative base path, so `dist/` can be served from any
-subpath, e.g. GitHub Pages at `/Mutuals/`.
+Pushes to `main` deploy to GitHub Pages via `.github/workflows/pages.yml`.
+The build uses a relative base path, so `dist/` works from any subpath.
 
 ## Layout
 
